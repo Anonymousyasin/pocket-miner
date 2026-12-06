@@ -7,7 +7,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 XMRIG_VERSION="${XMRIG_VERSION:-v6.26.0}"
 LIBUV_VERSION="${LIBUV_VERSION:-v1.53.0}"
-ANDROID_API="${ANDROID_API:-26}"
+ANDROID_API="${ANDROID_API:-28}"
 ABI="${ABI:-arm64-v8a}"
 BUILD_DIR="${BUILD_DIR:-$ROOT/.xmrig-build}"
 JOBS="${JOBS:-$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}"

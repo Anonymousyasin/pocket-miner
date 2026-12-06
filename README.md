@@ -24,7 +24,7 @@ debug key so it installs directly; use your own keystore before publishing.
 
 ## Usage
 
-1. Install the APK (`arm64-v8a` devices, Android 8.0+).
+1. Install the APK (`arm64-v8a` devices, Android 9.0+).
 2. Paste your Monero address and choose a pool (default `pool.supportxmr.com:3333`).
 3. Pick the number of threads and press **Start mining**.
 4. Keep the phone charging and cool. Mining stops automatically on low battery or severe overheating.
