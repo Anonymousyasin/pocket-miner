@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketMiner</string>
+    <string name="subtitle">Monero (XMR) · mine from your phone</string>
+
+    <string name="wallet_label">Payout wallet</string>
+    <string name="wallet_hint">Your Monero address (starts with 4 or 8)</string>
+    <string name="pool_label">Pool</string>
+    <string name="pool_hint">pool.supportxmr.com:3333</string>
+    <string name="worker_label">Worker</string>
+    <string name="worker_hint">phone</string>
+    <string name="threads_label">Threads</string>
+    <string name="threads_value">%1$d of %2$d threads</string>
+
+    <string name="start">Start mining</string>
+    <string name="stop">Stop mining</string>
+
+    <string name="status_idle">Idle</string>
+    <string name="status_starting">Starting…</string>
+    <string name="status_mining">Mining</string>
+    <string name="status_stopping">Stopping…</string>
+    <string name="status_error">Error</string>
+
+    <string name="accepted_label">Accepted</string>
+    <string name="rejected_label">Rejected</string>
+    <string name="uptime_label">Uptime</string>
+    <string name="zero_hashrate">0 H/s</string>
+
+    <string name="devices_title">Devices</string>
+    <string name="devices_body">Pair other phones on the same Wi-Fi and control their miners from one place.</string>
+    <string name="devices_next">MULTI-DEVICE DASHBOARD · NEXT BUILD</string>
+
+    <string name="footer_warning">Mining heats the phone and drains the battery. Keep it charging, in a cool place, and stop if it gets hot. Phone hashrates are small: treat this as participation, not income.</string>
+
+    <string name="notification_channel">Mining</string>
+    <string name="notification_title">PocketMiner</string>
+    <string name="notification_mining">Mining Monero · %1$s</string>
+
+    <string name="pool_invalid">Enter the pool as host:port, for example pool.supportxmr.com:3333</string>
+    <string name="error_binary_missing">Miner engine missing from this APK.</string>
+    <string name="error_start_failed">Could not start the miner.</string>
+    <string name="error_miner_exited">Miner stopped unexpectedly (exit code %1$d). Check the pool address.</string>
+    <string name="error_low_battery">Stopped: battery is low and not charging.</string>
+    <string name="error_hot">Stopped: the phone got too hot.</string>
+</resources>
